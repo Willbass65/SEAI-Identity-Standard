@@ -17,8 +17,8 @@
 | 👀 Unique Visitors (14-day window) | 0 |
 | 📄 Page Views (lifetime) | 197 |
 | 📄 Adjusted Page Views (14-day window) | 0 |
-| 📥 Unique Cloners (14-day window) | 59 |
-| 📥 Total Clones (lifetime) | 1268 |
+| 📥 Unique Cloners (14-day window) | 68 |
+| 📥 Total Clones (lifetime) | 1286 |
 
 > **Self-traffic accounting:** GitHub's traffic API cannot exclude the owner. The
 > adjusted figure subtracts views on provably admin-only pages (`/pulse`,
@@ -149,6 +149,14 @@
 > Maintained automatically by the daily steward from the GitHub Traffic API.
 > One row per day since launch. Rows never expire — unlike GitHub's own
 > 14-day traffic window, this ledger preserves the full history for review.
+
+## Daily History (Automated Ledger)
+
+> Maintained automatically by the daily steward from the GitHub Traffic API.
+> One row per day since launch. Rows never expire — unlike GitHub's own
+> 14-day traffic window, this ledger preserves the full history for review.
+> **Signal** column: `extraction` = clones with zero views (automated/farming
+> signature), `engaged` = views present, `quiet` = no traffic.
 
 ## Daily History (Automated Ledger)
 
@@ -1193,8 +1201,10 @@
 | 2026-12-09 | 0 | 0 | 2 | 2 | extraction |
 | 2026-12-10 | 0 | 0 | 3 | 3 | extraction |
 | 2026-12-11 | 0 | 0 | 4 | 4 | extraction |
+| 2026-12-12 | 0 | 0 | 4 | 4 | extraction |
+| 2026-12-13 | 0 | 0 | 14 | 9 | extraction |
 
-**Extraction share (lifetime):** 857 of 1268 clones (68%) occurred on view-less days across 97 extraction days. High extraction share indicates automated mirroring/farming rather than human adoption; treat stars, forks, issues, and discussion participants — not raw clones — as adoption signal.
+**Extraction share (lifetime):** 875 of 1286 clones (68%) occurred on view-less days across 99 extraction days. High extraction share indicates automated mirroring/farming rather than human adoption; treat stars, forks, issues, and discussion participants — not raw clones — as adoption signal.
 
 <!-- END daily-history -->
 
@@ -1272,7 +1282,7 @@ window with clean attribution against the Aug 15 floor (0 views / 2 clones).
 *Scorecard maintained by Cline for ALBOE USA LLC.*
 *Data sourced from GitHub REST API and GraphQL API.*
 
-### Governance Scorecard | 2026-12-14
+### Governance Scorecard | 2026-12-15
 
 | Item | Status |
 |---|---|
@@ -1283,4 +1293,4 @@ window with clean attribution against the Aug 15 floor (0 views / 2 clones).
 | Open PRs | 0 |
 | Discussions | 7 |
 | Security advisories | 0 |
-| Last refreshed (UTC) | 2026-12-14 04:50 |
+| Last refreshed (UTC) | 2026-12-15 11:11 |
